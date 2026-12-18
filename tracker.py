@@ -1,6 +1,6 @@
-# Project:      Expense Tracker (Installment 6: Every Job a Function)
+# Project:      Expense Tracker (Installment 7: Every Job a Function)
 # Author:       Daniel Ezra C. Galopo
-# Description:  Modular expense tracker storing records in a list of dictionaries.
+# Description:  Modular expense tracker with CSV persistence, input cleaning, and error handling.
 
 
 def print_banner():
@@ -23,7 +23,7 @@ def print_footer(name):
     """Display the goodbye message and program footer."""
     print(f"Goodbye, {name}!")
     print("-" * 40)
-    print("Made by: Daniel Ezra C. Galopo | Installment 6")
+    print("Made by: Daniel Ezra C. Galopo | Installment 7")
     print("=" * 40)
 
 
